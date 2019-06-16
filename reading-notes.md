@@ -34,8 +34,10 @@ any operations that can be achieved by array subscripting can also be done with 
     pa = &a[0]; // pa points to the element 0 of a, hence *(pa+1) is a[1]
     
 **by definition, the value of a variable or expression of type array is the address of element zero of the array.** thus, pa and a have the identical values after the following assignment:
+
     pa = &a[0];
 since the name of an array is synonym for the location of the initial element, the following also true:
+    
     pa = a; // now a[i] = *(pa+i) = *(a+i);
     pa[i]=a[i] = *(pa+i)
 in short: an array-and-index expression is equivalent to one written as a pointer and offset.
