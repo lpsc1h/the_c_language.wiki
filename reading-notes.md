@@ -1,4 +1,7 @@
 Welcome to the the_c_language wiki!
+### stack and heap memories in C
+
+    https://www.gribblelab.org/CBootCamp/7_Memory_Stack_vs_Heap.html
 
 ### 5.2 pointers and function arguments
 
@@ -28,6 +31,7 @@ note: so if we want to modify something in by calling a function, should we alwa
 
 ### 5.3 pointers and arrays
 any operations that can be achieved by array subscripting can also be done with pointers. the pointer version will in general be faster.
+**pointers are arrays, arrays are pointers (be careful, they are actually different things)**
 
     int a[10]; // define an array with size of 10
     int *pa;
